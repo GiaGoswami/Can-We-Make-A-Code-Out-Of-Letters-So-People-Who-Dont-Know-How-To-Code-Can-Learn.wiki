@@ -1,0 +1,2 @@
+Welcome to the Can-We-Make-A-Code-Out-Of-Letters-So-People-Who-Dont-Know-How-To-Code-Can-Learn wiki!
+I was wondering if we can make something like scratch but with python and make it even easier to understand!
